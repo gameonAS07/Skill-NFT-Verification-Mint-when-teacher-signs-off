@@ -1,0 +1,16 @@
+[package]
+name = "SkillNFTVerification"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x2ffd5fb31997892a28bc90e3c872eec1cd7c537da6f6adde4bb08356dd8c5474"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
